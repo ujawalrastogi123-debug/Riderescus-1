@@ -1,0 +1,17 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;background:#0b1214;color:#e6f4f1}
+header{padding:24px 16px;text-align:center;background:linear-gradient(180deg,#0f766e,#125e57)}
+h1{margin:0;font-weight:800;letter-spacing:.3px}
+.tagline{opacity:.9;margin:.5rem 0 0}
+main{max-width:900px;margin:0 auto;padding:20px;display:grid;gap:16px}
+.card{background:#0e1b1d;border:1px solid #184347;border-radius:14px;padding:16px;box-shadow:0 4px 20px rgba(0,0,0,.25)}
+h2{margin-top:0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 6px}
+button,.call,.wa{appearance:none;border:none;border-radius:12px;padding:12px 16px;font-weight:700;text-decoration:none;display:inline-block}
+button{background:#22c55e;color:#05201b}
+button:hover{filter:brightness(1.05);cursor:pointer}
+.call{background:#f59e0b;color:#1d1302}
+.wa{background:#10b981;color:#041b15}
+.status{min-height:1.2em;opacity:.95}
+.issues{padding-left:18px;margin:0;display:grid;gap:6px}
+footer{max-width:900px;margin:20px auto;padding:12px 20px;color:#9ad5cf;display:flex;justify-content:space-between;align-items:center}
+#installBtn{background:#38bdf8;color:#02121b}

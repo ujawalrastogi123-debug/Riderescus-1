@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>QuickFix Two-Wheeler Assist</title>
+    <meta name="theme-color" content="#0f766e">
+    <link rel="manifest" href="manifest.webmanifest">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>QuickFix Two‑Wheeler Assist</h1>
+      <p class="tagline">Fast roadside help in Sabarmati & Motera</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Need help right now?</h2>
+        <p>Share your live location and contact our team. We’ll guide you immediately.</p>
+        <div class="actions">
+          <button id="shareLocationBtn">Share Live Location</button>
+          <a id="callBtn" class="call" href="tel:+919537744639">Call Now</a>
+          <a id="whatsAppBtn" class="wa" href="#">WhatsApp</a>
+        </div>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="card">
+        <h2>Common Issues</h2>
+        <ul class="issues">
+          <li>Bike won’t start</li>
+          <li>Puncture / low air</li>
+          <li>Ran out of fuel</li>
+          <li>Battery jump-start</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Service Area</h2>
+        <p>Sabarmati • Motera • Nearby Ahmedabad</p>
+      </section>
+    </main>
+
+    <footer>
+      <button id="installBtn" hidden>Install App</button>
+      <p>© <span id="year"></span> QuickFix Assist</p>
+    </footer>
+  </body>
+</html>
