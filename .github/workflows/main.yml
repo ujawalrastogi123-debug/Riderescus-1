@@ -1,36 +1,32 @@
+
 name: Android CI - Build Riderescus APK
 
 on:
   push:
-    branches:
-      - main
-  pull_request:
+    branches: [ "main" ]
 
 jobs:
   build:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v3
+    - name: Checkout code
+      uses: actions/checkout@v4
 
-      - name: Set up JDK 17
-        uses: actions/setup-java@v3
-        with:
-          distribution: 'temurin'
-          java-version: '17'
+    - name: Set up JDK 17
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'temurin'
+        java-version: '17'
 
-      - name: Change directory to project
-        run: cd quickfix_two_wheeler_* && ls -la
+    - name: Grant execute permission for gradlew
+      run: chmod +x quickfix_two_wheeler_*/gradlew
 
-      - name: Grant execute permission for gradlew
-        run: cd quickfix_two_wheeler_* && chmod +x ./gradlew
+    - name: Build APK
+      run: cd quickfix_two_wheeler_* && ./gradlew assembleDebug
 
-      - name: Build Debug APK
-        run: cd quickfix_two_wheeler_* && ./gradlew assembleDebug
-
-      - name: Upload APK
-        uses: actions/upload-artifact@v3
-        with:
-          name: Riderescus-debug
-          path: quickfix_two_wheeler_*/app/build/outputs/apk/debug/app-debug.apk
+    - name: Upload APK
+      uses: actions/upload-artifact@v4
+      with:
+        name: Riderescus-APK
+        path: quickfix_two_wheeler_*/app/build/outputs/apk/debug/app-debug.apk
